@@ -2,7 +2,7 @@
 
 I’m a data professional with an M.S. in Data Analytics. I work with data at every stage, from raw sources to databases, queries, and visualizations.
 
-I make sure every result is validated for accuracy so people can rely on it. What I enjoy most is turning data into real solutions that help people, teams, and businesses perform their best.
+These ten projects grew out of my WGU coursework. The case studies pair results with the decisions they could inform, from planning a retention test to checking how many loans would need review.
 
 **Gadsden, Alabama · Open to Remote**
 
@@ -12,30 +12,30 @@ I make sure every result is validated for accuracy so people can rely on it. Wha
 
 ### Customer churn · Where should a retention team test an offer?
 
-In the telecom data, 37.3% of month-to-month customers churned, compared with 12.7% of customers on two-year contracts. I built a Tableau dashboard so a retention manager can compare those rates by state and choose a group for an outreach experiment. A holdout group would show whether the offer actually keeps more customers. [Interactive dashboard](https://public.tableau.com/app/profile/jesse.coggins6637/viz/ChurnRateDashboard_17756852469330/CustomerChurnDashboardKeyTrendsbyIncomeRegionContractPayment) · [Project and walkthrough](https://github.com/JesseCoggins/customer-churn-dashboard)
+In a telecom dataset, 37.3% of month-to-month customers churned, compared with 12.7% of customers on two-year contracts. The Tableau workbook breaks down churn by state and contract. A retention team could test an offer with randomly selected monthly customers and compare churn with a holdout group. [Earlier Tableau Public view](https://public.tableau.com/app/profile/jesse.coggins6637/viz/ChurnRateDashboard_17756852469330/CustomerChurnDashboardKeyTrendsbyIncomeRegionContractPayment) · [Updated workbook and walkthrough](https://github.com/JesseCoggins/customer-churn-dashboard)
 
 ### Loan default · What does a risk flag mean for an underwriter?
 
-At the model’s chosen threshold, 1,380 test loans would have gone to manual review. Of those, 787 defaulted and 593 were labeled non-default. Another 2,186 defaults went unflagged. Those counts give an underwriting team a way to weigh the cost of missed defaults against the number of additional files it can review. [Project](https://github.com/JesseCoggins/loan-default-risk-capstone) · [Stakeholder presentation](https://github.com/JesseCoggins/loan-default-risk-capstone/blob/main/docs/loan-default-presentation.pdf)
+At its default setting, the Random Forest flagged 1,380 of 18,218 test records. Of those, 787 carried the default label and 593 did not. Another 2,186 positive labels went unflagged. The workbook does not specify a repayment event or follow-up period, so the counts illustrate review volume. [Project](https://github.com/JesseCoggins/loan-default-risk-capstone) · [Stakeholder presentation](https://github.com/JesseCoggins/loan-default-risk-capstone/blob/main/docs/loan-default-presentation.pdf)
 
 ### Flight delays · How precise is an estimate for schedule planning?
 
-I built an API that lets a planner compare average departure delays from Atlanta by destination and scheduled times. The pipeline reproduced a held-out RMSE of 8.92 minutes. Its evaluation excluded delays of an hour or more, which limits how a planner should use the estimate during major disruptions. [Flight-delay pipeline](https://github.com/JesseCoggins/flight-delay-mlops)
+The API estimates average departure delay from Atlanta by destination and scheduled times. Across 1,415 test groups, the model’s root mean squared error was 8.92 minutes. Simply predicting zero delay did better at 7.35 minutes. The analysis excludes delays of an hour or more. [Flight-delay pipeline](https://github.com/JesseCoggins/flight-delay-mlops)
 
 ### Hospital readmission · What can the records show for discharge planning?
 
-I trained a Random Forest that achieved 97.9% held-out accuracy and 0.999 ROC-AUC, and separately explored three patient segments with K-Means and PCA. The classifier includes completed length of stay, available at discharge. An additional feature-timing check shows why these results do not support decisions at admission. [Hospital readmission analysis](https://github.com/JesseCoggins/hospital-readmission-ml)
+The Random Forest classified 97.9% of the test records correctly, but it used the completed length of stay. That one measurement ranked patients about as well as the full model. Removing it dropped ROC-AUC from 0.999 to 0.492. The result has little use at admission. [Hospital readmission analysis](https://github.com/JesseCoggins/hospital-readmission-ml)
 
 ## More coursework
 
-| Project | Decision it supports |
+| Project | What the results show |
 |---|---|
-| [Cargo network optimization](https://github.com/JesseCoggins/cargo-network-optimization) | Route freight at the lowest modeled cost while meeting demand. The optimal plan used all CVG capacity and left 6,253 tons available at AFW. |
-| [EcoMart database design](https://github.com/JesseCoggins/ecomart-relational-nosql-database-design) | Give managers consistent quarterly revenue and profit figures so they can compare regions and product lines across 100,000 sales records. |
-| [Hospital revenue forecasting](https://github.com/JesseCoggins/revenue-forecasting-arima) | Compare ARIMA with assuming daily receipts stay flat. On the same 146 held-out days, no change had slightly lower error when all forecasts were issued together; daily refitting favored ARIMA. The notebook also projects 30 days beyond the observed data. |
-| [Statistical analysis and market basket](https://github.com/JesseCoggins/statistical-analysis-and-market-basket) | Choose a bundle to test. One of the strongest product combinations appeared in just five of 441 baskets, a reason to start with a small merchandising trial. |
-| [Seedling image classification](https://github.com/JesseCoggins/seedling-image-classifier) | Help botanists sort crop and weed images. Species-level results show which labels most need an expert’s second look. |
-| [Movie-review sentiment](https://github.com/JesseCoggins/sentiment-analysis-bilstm) | Test whether a text classifier could flag complaints for staff to read. The IMDb evaluation shows how many positive reviews also land in that queue. |
+| [Cargo network optimization](https://github.com/JesseCoggins/cargo-network-optimization) | Across 65 destinations, the minimum monthly cost falls from 200,863.75 to 199,476.25 cost units if four additional direct routes are eligible. |
+| [EcoMart database design](https://github.com/JesseCoggins/ecomart-relational-nosql-database-design) | Separate revenue and profit reports cover 100,000 sales records. Both the PostgreSQL and MongoDB loaders reject repeat imports. |
+| [Hospital revenue forecasting](https://github.com/JesseCoggins/revenue-forecasting-arima) | ARIMA benefited from fresh observations for next-day forecasts. Holding the latest level flat gave lower overall error for 30-day totals across 117 overlapping windows. |
+| [Statistical analysis and market basket](https://github.com/JesseCoggins/statistical-analysis-and-market-basket) | The featured bundle appeared in five baskets. The 182 rules tied for highest lift reflect just seven sets of orders. |
+| [Seedling image classification](https://github.com/JesseCoggins/seedling-image-classifier) | The original model got 475 of 713 right, or 474 of 712 after excluding one photo also in training. A separate run with duplicates removed got 570 of 712. |
+| [Movie-review sentiment](https://github.com/JesseCoggins/sentiment-analysis-bilstm) | The original model flagged 47 reviews, including seven false alarms. The text cleaner treated “good” and “not good” alike. |
 
 ## Tools
 
