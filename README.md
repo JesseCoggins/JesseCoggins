@@ -34,7 +34,7 @@ The Random Forest classified 97.9% of the test records correctly, but it used th
 | [EcoMart database design](https://github.com/JesseCoggins/ecomart-relational-nosql-database-design) | Separate revenue and profit reports cover 100,000 sales records. Both the PostgreSQL and MongoDB loaders reject repeat imports. |
 | [Hospital revenue forecasting](https://github.com/JesseCoggins/revenue-forecasting-arima) | ARIMA benefited from fresh observations for next-day forecasts. Holding the latest level flat gave lower overall error for 30-day totals across 117 overlapping windows. |
 | [Statistical analysis and market basket](https://github.com/JesseCoggins/statistical-analysis-and-market-basket) | The featured bundle appeared in five baskets. The 182 rules tied for highest lift reflect just seven sets of orders. |
-| [Seedling image classification](https://github.com/JesseCoggins/seedling-image-classifier) | The original model got 475 of 713 right, or 474 of 712 after excluding one photo also in training. A separate run with duplicates removed got 570 of 712. |
+| [Seedling image classification](https://github.com/JesseCoggins/seedling-image-classifier) | The original model got 475 of 713 right, or 474 of 712 after excluding one photo also in training. After removing exact duplicates, two training settings gave 458 and 570 correct on the same 712 images. |
 | [Movie-review sentiment](https://github.com/JesseCoggins/sentiment-analysis-bilstm) | The original model flagged 47 reviews, including seven false alarms. The text cleaner treated “good” and “not good” alike. |
 
 ## Tools
