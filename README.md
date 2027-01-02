@@ -16,15 +16,15 @@ In a telecom dataset, 37.3% of month-to-month customers churned, compared with 1
 
 ### Loan default · What does a risk flag mean for an underwriter?
 
-At its default setting, the Random Forest flagged 1,380 of 18,218 test records. Of those, 787 carried the default label and 593 did not. Another 2,186 positive labels went unflagged. The workbook does not specify a repayment event or follow-up period, so the counts illustrate review volume. [Project](https://github.com/JesseCoggins/loan-default-risk-capstone) · [Stakeholder presentation](https://github.com/JesseCoggins/loan-default-risk-capstone/blob/main/docs/loan-default-presentation.pdf)
+At its default setting, the Random Forest flagged 1,380 of 18,218 test records. Of those, 787 carried the default label and 593 did not. Another 2,186 positive labels didn’t pass the model’s 50% cutoff, so it missed them. The workbook does not specify a repayment event or follow-up period, so the counts illustrate review volume. [Project](https://github.com/JesseCoggins/loan-default-risk-capstone) · [Stakeholder presentation](https://github.com/JesseCoggins/loan-default-risk-capstone/blob/main/docs/loan-default-presentation.pdf)
 
 ### Flight delays · How precise is an estimate for schedule planning?
 
-The API estimates average departure delay from Atlanta by destination and scheduled times. Across 1,415 test groups, the model’s root mean squared error was 8.92 minutes. Simply predicting zero delay did better at 7.35 minutes. The analysis excludes delays of an hour or more. [Flight-delay pipeline](https://github.com/JesseCoggins/flight-delay-mlops)
+The API estimates average departure delay from Atlanta by destination and scheduled times. Across 1,415 test groups, the model’s root mean squared error was 8.92 minutes. Simply predicting zero delay did better at 7.35 minutes because the test week ran slightly early, while the training weeks averaged about 4.7 minutes late. The analysis excludes delays of an hour or more. [Flight-delay pipeline](https://github.com/JesseCoggins/flight-delay-mlops)
 
 ### Hospital readmission · What can the records show for discharge planning?
 
-The Random Forest classified 97.9% of the test records correctly, but it used the completed length of stay. That one measurement ranked patients about as well as the full model. Removing it dropped ROC-AUC from 0.999 to 0.492. The result has little use at admission. [Hospital readmission analysis](https://github.com/JesseCoggins/hospital-readmission-ml)
+The Random Forest classified 97.9% of the test records correctly, but it used the completed length of stay. That one measurement ranked patients about as well as the full model. Removing it dropped ROC-AUC from 0.999 to 0.492, about the same as guessing. The result has little use at admission. [Hospital readmission analysis](https://github.com/JesseCoggins/hospital-readmission-ml)
 
 ## More coursework
 
